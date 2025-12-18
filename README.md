@@ -1,36 +1,30 @@
-Ang IAS102 Login System ay isang web application na ginawa para sa secure na pamamahala ng user accounts at records ng mga empleyado. Gamit ang Role-Based Access Control (RBAC), nag-iiba ang dashboard at features na makikita ng user depende kung sila ay Admin o Regular Employee.
-1. Authentication & Security
-Secure Login: Kinakailangan ng tamang username at password para makapasok sa system.
+IAS102 Login & Employee Management System
+The IAS102 Login System is a web-based application designed for the secure management of user accounts and employee records. Utilizing Role-Based Access Control (RBAC), the system dynamically adjusts the dashboard and available features based on the user's role—either Admin or Regular Employee.
 
-Password Policy: May mahigpit na requirement sa password (8 characters minimum, may uppercase, lowercase, at number) para sa seguridad.
+🛡️ Authentication & Security
+Secure Login: Access is restricted to users with valid credentials stored in the database.
 
-Activity Logs: Tinatala ng system ang bawat login at updates na ginagawa para sa auditing.
+Strict Password Policy: To ensure high-level security, the system enforces a policy requiring a minimum of 8 characters, including uppercase letters, lowercase letters, and numbers.
 
-2. Admin Portal (Full Access)
-User Management: Ang Admin ay may kakayahang mag-add, edit, reset ng password, o mag-disable ng account.
+Activity Logs (Audit Trail): The system automatically records every login attempt and data update, ensuring accountability and easy auditing.
 
-Permission Control: Maaaring i-customize ng Admin ang specific permissions (Add, Edit, View) ng bawat user.
+👤 Admin Portal (Full Access)
+User Management: Admins have the authority to add new users, edit existing profiles, reset passwords, or disable accounts as needed.
 
-Employee Records: Pamamahala sa detalyadong impormasyon ng mga empleyado tulad ng Department at Position.
+Granular Permission Control: Admins can specifically customize user permissions, such as the ability to Add, Edit, or View records.
 
-3. Employee Portal (Limited Access)
-Personal Dashboard: View-only access sa sariling employee record at account status.
+Employee Records Management: A centralized hub for managing detailed employee information, including Department and Position.
 
-Self-Service Password: Kakayahan ng empleyado na palitan ang sariling password basta sumusunod sa security requirements.
+👥 Employee Portal (Limited Access)
+Personal Dashboard: Provides a view-only interface where employees can check their own record and account status.
 
-🛠️ Database Setup
-Database Name: ias_final_db
+Self-Service Password Update: Employees can update their own passwords at any time, provided the new password meets the system's security requirements.
 
-Tables:
+🛠️ Database Architecture
+The system is powered by a relational database named ias_final_db, consisting of the following key tables:
 
-users: Naglalaman ng account credentials, roles, at permissions.
+users: Stores account credentials, roles, and assigned permissions.
 
-employees: Listahan ng profile ng bawat empleyado.
+employees: Contains the comprehensive profile list for every staff member.
 
-activity_logs: Kasaysayan ng mga kaganapan sa loob ng system.
-
-🔑 Login Credentials (Testing)
-Role,Username,Password,Permissions
-Admin,marymae_admin,Marymae@2025,"Add, Edit, View, Delete"
-Regular,em_user,Employee#2025,View Only
-
+activity_logs: Maintains a chronological history of all system events and user actions.
